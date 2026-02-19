@@ -4,7 +4,7 @@ pipeline {
     stages {
         stage('Checkout') {
             steps {
-                git 'https://github.com/YOUR_USERNAME/jenkins-demo-0.git'
+                git 'https://github.com/harshini-m-devops/jenkins-demo-0.git'
             }
         }
 
