@@ -2,12 +2,6 @@ pipeline {
     agent any
 
     stages {
-        stage('Checkout') {
-            steps {
-                git 'https://github.com/harshini-m-devops/jenkins-demo-0.git'
-            }
-        }
-
         stage('Build') {
             steps {
                 sh 'chmod +x script.sh'
